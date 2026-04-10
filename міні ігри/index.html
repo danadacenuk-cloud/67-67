@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Warning</title>
+    <style>
+        body {
+            background-color: white; /* Белый фон */
+            margin: 0;
+            padding: 20px;
+            overflow-wrap: break-word; /* Чтобы текст переносился */
+            font-family: "Courier New", Courier, monospace;
+            font-weight: bold;
+            user-select: none; /* Чтобы текст нельзя было выделить */
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .text-item {
+            color: black; /* Черные надписи */
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="main-container">
+        </div>
+
+    <script>
+        const container = document.getElementById('main-container');
+        const message = "we are you hacking";
+        
+        // Цикл, который создает 500 копий надписи
+        for (let i = 0; i < 500; i++) {
+            const span = document.createElement('span');
+            span.className = 'text-item';
+            span.innerText = message;
+            container.appendChild(span);
+        }
+    </script>
+</body>
+</html>
